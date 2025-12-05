@@ -1,0 +1,58 @@
+# Laravel & PHP
+/vendor/
+.env
+.env.*
+.env.backup
+.env.production
+.phpunit.result.cache
+Homestead.yaml
+Homestead.json
+
+# Laravel caches
+/storage/app/public
+/storage/framework/cache/data
+/storage/framework/sessions
+/storage/framework/views
+/storage/logs
+/storage/debugbar
+
+LeadMatrix/
+
+# Composer
+/composer.lock
+/composer.phar
+
+# Node & Frontend
+/node_modules/
+npm-debug.log
+yarn-debug.log
+yarn-error.log
+/public/hot
+/public/build
+/public/storage
+
+# CI/CD Artifacts (GitHub Actions, GitLab, Bitbucket Pipelines)
+*.cache
+*.log
+ci-artifacts/
+coverage/
+test-output/
+
+# IDE files
+/.idea/
+/.vscode/
+/*.code-workspace
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Build / Deployment Files
+/.fleet/
+build/
+dist/
+
+# Misc
+*.zip
+*.tar.gz
+*.bak
