@@ -16,6 +16,8 @@ Homestead.json
 /storage/logs
 /storage/debugbar
 
+application/migrations/
+
 LeadMatrix/
 
 # Composer
